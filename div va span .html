@@ -1,0 +1,69 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Div element bo'yicha amaliyot</title>
+    <style>
+      .header {
+        display: flex;
+        justify-content: space-between;
+      }
+      .hero {
+        display: flex;
+        align-items: center;
+        gap: 120px;
+      }
+      .about {
+        display: flex;
+        gap: 120px;
+        align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header section(websitening bosh qismi) -->
+    <div class="header">
+      <div>
+        <img src="./images/logo.svg" alt="Logo" />
+      </div>
+      <div>
+        <a href="#">Boshlash</a>
+        <a href="#">Biz haqimizda</a>
+        <a href="#">Xizmatlar</a>
+        <a href="#">Bog'lanish</a>
+      </div>
+      <div>
+        <button>Rejalashtirish</button>
+      </div>
+    </div>
+
+    <!-- Hero section -->
+    <div class="hero">
+      <div class="hero__left">
+        <h3>Xush kelibsiz, DOCTORCARE 👋</h3>
+        <h1>Hamma uchun soddalashtirilgan tibbiy xizmat</h1>
+        <p>doktor doktor kayfiyat yo'qdir kafiyat bo'lsa doktor yo'qdir</p>
+        <button>Maslahatlashish</button>
+      </div>
+      <div class="hero__right">
+        <img src="./css/doktor photo.jpg" alt="hero image" />
+      </div>
+    </div>
+    <!-- stats section -->
+
+    <!-- About section -->
+    <div class="about">
+      <div class="about__left">
+        <img src="./css/about photo" alt="About image" />
+      </div>
+      <div class="about__right">
+        <h3>Biz haqimizda</h3>
+        <h2>Biz kimligizmizni va nima uchun mavjudligimizni tushuning</h2>
+        <p>
+          Ular yumshoq va og'riqli joyni tark atmaydilar. U o'z oilasiga xizmat
+          ko'rsatishni xoxlaydi. Ular juda yumshoq va og'riqli joyni tark
+          etmaydilar
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
