@@ -1,14 +1,61 @@
-<!doctype html>
+!doctype html>
 <html>
   <head>
-    <title>formsda mustaqil o'zim</title>
+    <title>Form elementlari</title>
   </head>
   <body>
-    <h2>Anketa so'rovnoma</h2>
     <form>
-      <label for="firstname">Ismingiz</label>
-      <input type="text" id="firstname" placeholder="Doniyorbek" />
+      <label for="username">Foydalanuvchi nomi</label>
+      <input
+        type="text"
+        id="username"
+        name="username"
+        placeholder="Doniyorbek"
+      />
+      <!-- Radio button -->
+      <h3>Jinsingizni tanlang</h3>
+      <input type="radio" id="male" name="gender" value="male" />
+      <label for="male">Erkak</label>
       <br />
+      <input type="radio" id="female" name="gender" value="female" />
+      <label for="female">Ayol</label>
+      <br />
+      <input type="radio" id="other" name="gender" value="other" />
+      <label for="other">Boshqa</label>
+      <br />
+      <!-- checkbox -->
+      <h3>Qiziqishlaringiz(bir nechta variant tanlash mumkin)</h3>
+      <input type="checkbox" id="interest1" name="interest" value="math" />
+      <label for="interest">Matematika</label>
+      <br />
+      <input type="checkbox" id="interest2" name="interest" value="english" />
+      <label for="interest2">Ingliz tili</label>
+      <br />
+      <input type="checkbox" id="interest3" name="interest" value="IT" />
+      <label for="interest3">It</label>
+      <br />
+      <br />
+      <label for="file">3x4 lik fayl tanlang</label>
+      <input type="file" id="file" name="image_file" />
+      <br />
+      <br />
+      <!-- textarea -->
+      <label for="comment">Izoh qoldiring</label>
+      <textarea name="comment" id="comment" rows="4" cols="10"></textarea>
+      <br />
+      <br />
+      <!-- select(option) -->
+      <label for="country">Davlatingizni tanlang</label>
+      <select name="country" id="country">
+        <option value="uzb">O'zbekiston</option>
+        <option value="usa">Amerika</option>
+        <option value="uk">Britaniya</option>
+        <option value="rus">Rossiya</option>
+        <option value="fr">Fransiya</option>
+      </select>
+      <br />
+      <br />
+      <button type="submit">Yuborish</button>
     </form>
   </body>
 </html>
